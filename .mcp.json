@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "google-stitch": {
+      "command": "npx",
+      "args": ["-y", "@google/stitch-mcp"],
+      "env": {
+        "STITCH_API_KEY": "AQ.Ab8RN6ID0-K7HlCA09HxK9YpHhgZgbHLbZOSclisXBegtMIiuA"
+      }
+    }
+  }
+}
